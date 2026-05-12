@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aurum Coffee — Luxury Café Experience</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">
+      <span class="logo-icon">☕</span>
+      <span class="logo-text">AURUM</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#testimonials">Reviews</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-cta">
+      <button class="btn-order" id="navOrderBtn">Order Coffee</button>
+    </div>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- ===== MOBILE MENU ===== -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#hero" class="mob-link">Home</a></li>
+      <li><a href="#menu" class="mob-link">Menu</a></li>
+      <li><a href="#about" class="mob-link">About</a></li>
+      <li><a href="#testimonials" class="mob-link">Reviews</a></li>
+      <li><a href="#contact" class="mob-link">Contact</a></li>
+      <li><button class="btn-order mob-order" id="mobOrderBtn">Order Coffee</button></li>
+    </ul>
+  </div>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="hero-overlay"></div>
+      <div class="hero-particles" id="particles"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow reveal">Est. 2015 · Lagos, Nigeria</p>
+      <h1 class="hero-title">
+        <span class="line reveal delay-1">Sip.</span>
+        <span class="line reveal delay-2">Relax.</span>
+        <span class="line gold reveal delay-3">Repeat.</span>
+      </h1>
+      <p class="hero-sub reveal delay-4">Where every cup tells a story of craftsmanship, warmth, and pure indulgence.</p>
+      <div class="hero-buttons reveal delay-5">
+        <button class="btn-primary" id="heroOrderBtn">
+          <span>Order Coffee</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </button>
+        <a href="#menu" class="btn-ghost">Explore Menu</a>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+    <div class="hero-stats">
+      <div class="stat reveal">
+        <span class="stat-num">12K+</span>
+        <span class="stat-label">Happy Guests</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat reveal delay-1">
+        <span class="stat-num">48</span>
+        <span class="stat-label">Blends</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat reveal delay-2">
+        <span class="stat-num">9yr</span>
+        <span class="stat-label">Of Excellence</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MARQUEE STRIP ===== -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span>Single Origin Beans</span><span class="dot">✦</span>
+      <span>Artisan Roasts</span><span class="dot">✦</span>
+      <span>Handcrafted Blends</span><span class="dot">✦</span>
+      <span>Premium Experience</span><span class="dot">✦</span>
+      <span>Free WiFi</span><span class="dot">✦</span>
+      <span>24/7 Service</span><span class="dot">✦</span>
+      <span>Single Origin Beans</span><span class="dot">✦</span>
+      <span>Artisan Roasts</span><span class="dot">✦</span>
+      <span>Handcrafted Blends</span><span class="dot">✦</span>
+      <span>Premium Experience</span><span class="dot">✦</span>
+      <span>Free WiFi</span><span class="dot">✦</span>
+      <span>24/7 Service</span><span class="dot">✦</span>
+    </div>
+  </div>
+
+  <!-- ===== MENU SECTION ===== -->
+  <section class="menu-section" id="menu">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Our Offerings</p>
+        <h2 class="section-title">Curated <em>Menu</em></h2>
+        <p class="section-sub">Each item crafted with precision, passion, and the finest ingredients.</p>
+      </div>
+
+      <!-- Category Tabs (visual only) -->
+      <div class="menu-tabs reveal">
+        <div class="menu-tab active">Hot Coffee</div>
+        <div class="menu-tab">Cold Coffee</div>
+        <div class="menu-tab">Desserts</div>
+        <div class="menu-tab">Breakfast</div>
+      </div>
+
+      <!-- Menu Grid -->
+      <div class="menu-grid">
+
+        <!-- Caramel Latte -->
+        <div class="menu-card reveal">
+          <div class="card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?w=600&q=80" alt="Caramel Latte" loading="lazy" />
+            <div class="card-badge">Hot Coffee</div>
+          </div>
+          <div class="card-body">
+            <div class="card-top">
+              <h3>Caramel Latte</h3>
+              <span class="card-price">₦4,200</span>
+            </div>
+            <p>Velvety espresso with rich caramel drizzle and steamed whole milk, finished with a touch of sea salt.</p>
+            <div class="card-footer-meta">
+              <span>🌡 Hot</span><span>☕ Espresso Base</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Classic Cappuccino -->
+        <div class="menu-card reveal delay-1">
+          <div class="card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1572286258217-215cf8e2320d?w=600&q=80" alt="Classic Cappuccino" loading="lazy" />
+            <div class="card-badge">Hot Coffee</div>
+          </div>
+          <div class="card-body">
+            <div class="card-top">
+              <h3>Classic Cappuccino</h3>
+              <span class="card-price">₦3,800</span>
+            </div>
+            <p>Perfectly balanced triple-shot espresso topped with thick microfoam and a dusting of premium cocoa.</p>
+            <div class="card-footer-meta">
+              <span>🌡 Hot</span><span>☕ Triple Shot</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Iced Mocha -->
+        <div class="menu-card reveal delay-2">
+          <div class="card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600&q=80" alt="Iced Mocha" loading="lazy" />
+            <div class="card-badge">Cold Coffee</div>
+          </div>
+          <div class="card-body">
+            <div class="card-top">
+              <h3>Iced Mocha</h3>
+              <span class="card-price">₦4,500</span>
+            </div>
+            <p>Double espresso poured over ice with dark Belgian chocolate, cold milk, and whipped cream rosette.</p>
+            <div class="card-footer-meta">
+              <span>❄️ Iced</span><span>🍫 Belgian Choc</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Vanilla Espresso -->
+        <div class="menu-card reveal delay-3">
+          <div class="card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1485808191679-5f86510bd9d4?w=600&q=80" alt="Vanilla Espresso" loading="lazy" />
+            <div class="card-badge">Cold Coffee</div>
+          </div>
+          <div class="card-body">
+            <div class="card-top">
+              <h3>Vanilla Espresso</h3>
+              <span class="card-price">₦4,000</span>
+            </div>
+            <p>Cold-brewed Madagascar vanilla espresso over crushed ice with oat milk and a cinnamon whisper.</p>
+            <div class="card-footer-meta">
+              <span>❄️ Cold Brew</span><span>🌿 Oat Milk</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pancake Breakfast -->
+        <div class="menu-card reveal delay-1">
+          <div class="card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=600&q=80" alt="Pancake Breakfast" loading="lazy" />
+            <div class="card-badge">Breakfast</div>
+          </div>
+          <div class="card-body">
+            <div class="card-top">
+              <h3>Pancake Breakfast</h3>
+              <span class="card-price">₦5,500</span>
+            </div>
+            <p>Fluffy buttermilk stacks with warm maple syrup, fresh seasonal berries, and a side of clotted cream.</p>
+            <div class="card-footer-meta">
+              <span>🥞 Breakfast</span><span>🍓 Seasonal Fruits</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Chocolate Lava Cake -->
+        <div class="menu-card reveal delay-2">
+          <div class="card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1624353365286-3f8d62daad51?w=600&q=80" alt="Chocolate Fondant" loading="lazy" />
+            <div class="card-badge">Desserts</div>
+          </div>
+          <div class="card-body">
+            <div class="card-top">
+              <h3>Chocolate Fondant</h3>
+              <span class="card-price">₦3,200</span>
+            </div>
+            <p>Warm dark chocolate fondant with a molten center, served with Madagascan vanilla bean gelato.</p>
+            <div class="card-footer-meta">
+              <span>🍫 Dessert</span><span>🍦 Gelato</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section class="about-section" id="about">
+    <div class="about-inner">
+      <div class="about-image-col reveal">
+        <div class="about-img-frame">
+          <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=900&q=80" alt="Aurum Café Interior" loading="lazy" />
+          <div class="img-accent"></div>
+          <div class="about-badge glass">
+            <span class="badge-num">9</span>
+            <span class="badge-text">Years of<br>Excellence</span>
+          </div>
+        </div>
+      </div>
+      <div class="about-text-col">
+        <p class="section-eyebrow reveal">Our Story</p>
+        <h2 class="section-title reveal">More Than Coffee.<br><em>A Way of Life.</em></h2>
+        <p class="about-desc reveal delay-1">At Aurum Coffee, we believe a perfect cup is the product of devotion — to the farmer, the roaster, and the barista who brings it all together. Since 2015, we have sourced only the top 1% of single-origin beans from Ethiopia, Colombia, and Rwanda.</p>
+        <p class="about-desc reveal delay-2">Our café is a sanctuary. A place where time slows, conversations deepen, and every sip is an act of pure self-care.</p>
+
+        <div class="feature-grid reveal delay-3">
+          <div class="feature-box glass">
+            <div class="feature-icon">🫘</div>
+            <h4>Premium Beans</h4>
+            <p>Top 1% single-origin, ethically sourced from three continents.</p>
+          </div>
+          <div class="feature-box glass">
+            <div class="feature-icon">📶</div>
+            <h4>Free WiFi</h4>
+            <p>Blazing-fast 1Gbps fibre internet throughout the café.</p>
+          </div>
+          <div class="feature-box glass">
+            <div class="feature-icon">🏛</div>
+            <h4>Modern Interior</h4>
+            <p>Award-winning design by Studio Noirelle, Lagos.</p>
+          </div>
+          <div class="feature-box glass">
+            <div class="feature-icon">🌙</div>
+            <h4>24/7 Service</h4>
+            <p>We never close. Your cravings have no schedule.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="testimonials-section" id="testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Voices</p>
+        <h2 class="section-title">What Our <em>Guests</em> Say</h2>
+      </div>
+
+      <div class="testimonials-grid">
+
+        <div class="testimonial-card glass reveal">
+          <div class="stars">★★★★★</div>
+          <p class="review-text">"Aurum is not just a coffee shop — it is a ritual. I come here every morning and leave feeling like a different person. The Caramel Latte alone is worth the trip."</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar" style="background: linear-gradient(135deg,#b8860b,#8b4513)">A</div>
+            <div>
+              <strong>Adaeze Okafor</strong>
+              <span>Creative Director, Lagos</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card glass reveal delay-1 featured">
+          <div class="stars">★★★★★</div>
+          <p class="review-text">"The ambiance is cinematic. I brought a client here for a meeting and they were so impressed they signed the deal before the coffees arrived. This place radiates success."</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar" style="background: linear-gradient(135deg,#4a1942,#b8860b)">K</div>
+            <div>
+              <strong>Kwame Mensah</strong>
+              <span>CEO, Meridian Group</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card glass reveal delay-2">
+          <div class="stars">★★★★★</div>
+          <p class="review-text">"The pancakes are criminally good. But what keeps me coming back is the atmosphere — dark, warm, and impossibly cool. Aurum is my second home."</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar" style="background: linear-gradient(135deg,#2c4a1e,#b8860b)">T</div>
+            <div>
+              <strong>Temi Alade</strong>
+              <span>Lifestyle Blogger</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card glass reveal delay-1">
+          <div class="stars">★★★★★</div>
+          <p class="review-text">"I've visited cafés across 30 countries. Aurum stands among the very finest — for its beans, its service, and its soul. A truly world-class experience in Lagos."</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar" style="background: linear-gradient(135deg,#1a3a4a,#b8860b)">J</div>
+            <div>
+              <strong>James Whitfield</strong>
+              <span>Travel Writer, London</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card glass reveal delay-2">
+          <div class="stars">★★★★★</div>
+          <p class="review-text">"Their Vanilla Espresso is the reason I wake up early. The staff remember your name, your order, and your mood. That level of care is rare and precious."</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar" style="background: linear-gradient(135deg,#4a2c1a,#c8960c)">F</div>
+            <div>
+              <strong>Funmilayo Bello</strong>
+              <span>Architect, Abuja</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT / CTA SECTION ===== -->
+  <section class="contact-section" id="contact">
+    <div class="contact-bg-overlay"></div>
+    <div class="container contact-inner">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Visit Us</p>
+        <h2 class="section-title">Come, Stay <em>Awhile.</em></h2>
+        <p class="section-sub">Whether you're working, meeting, or simply escaping — Aurum is always ready for you.</p>
+      </div>
+      <div class="contact-buttons reveal">
+        <button class="btn-primary" id="bookTableBtn">
+          <span>Book A Table</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>
+        </button>
+        <button class="btn-ghost-gold" id="contactUsBtn">Contact Us</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="logo-icon">☕</span>
+        <span class="logo-text">AURUM</span>
+        <p>Luxury Coffee Experience<br>Lagos, Nigeria</p>
+      </div>
+      <div class="footer-links">
+        <h5>Explore</h5>
+        <a href="#menu">Menu</a>
+        <a href="#about">About</a>
+        <a href="#testimonials">Reviews</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-socials-col">
+        <h5>Follow Us</h5>
+        <div class="footer-socials">
+          <a href="#" class="social-link" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            Instagram
+          </a>
+          <a href="#" class="social-link" aria-label="TikTok">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.18 8.18 0 004.78 1.54V6.77a4.85 4.85 0 01-1.01-.08z"/></svg>
+            TikTok
+          </a>
+          <a href="#" class="social-link" aria-label="Twitter">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            Twitter / X
+          </a>
+          <a href="#" class="social-link" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            Facebook
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 Aurum Coffee. All rights reserved. Crafted with ❤️ in Lagos.</p>
+    </div>
+  </footer>
+
+  <!-- ===== ORDER MODAL ===== -->
+  <div class="modal-overlay" id="orderOverlay">
+    <div class="modal glass" id="orderModal">
+      <button class="modal-close" id="closeOrder">✕</button>
+      <div class="modal-header">
+        <span class="modal-icon">☕</span>
+        <h3>Order Your Coffee</h3>
+        <p>Crafted to perfection, delivered to your table.</p>
+      </div>
+      <div class="modal-body">
+        <div class="form-group">
+          <label>Choose Your Drink</label>
+          <div class="custom-select">
+            <select id="coffeeSelect">
+              <option value="">Select a coffee...</option>
+              <option>Caramel Latte — ₦4,200</option>
+              <option>Classic Cappuccino — ₦3,800</option>
+              <option>Iced Mocha — ₦4,500</option>
+              <option>Vanilla Espresso — ₦4,000</option>
+              <option>Chocolate Fondant — ₦3,200</option>
+              <option>Pancake Breakfast — ₦5,500</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Drink Size</label>
+          <div class="size-selector">
+            <button class="size-btn active" data-size="Small">S<span>Small</span></button>
+            <button class="size-btn" data-size="Medium">M<span>Medium</span></button>
+            <button class="size-btn" data-size="Large">L<span>Large</span></button>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Special Instructions</label>
+          <textarea placeholder="e.g. Extra shot, oat milk, less sugar..." rows="3" id="orderInstructions"></textarea>
+        </div>
+        <button class="btn-confirm" id="confirmOrder">Confirm Order</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== BOOK TABLE MODAL ===== -->
+  <div class="modal-overlay" id="bookOverlay">
+    <div class="modal glass" id="bookModal">
+      <button class="modal-close" id="closeBook">✕</button>
+      <div class="modal-header">
+        <span class="modal-icon">🍽</span>
+        <h3>Reserve Your Table</h3>
+        <p>We'll have everything ready for your arrival.</p>
+      </div>
+      <div class="modal-body">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Full Name</label>
+            <input type="text" placeholder="Your name" />
+          </div>
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" placeholder="your@email.com" />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Date</label>
+            <input type="date" />
+          </div>
+          <div class="form-group">
+            <label>Time</label>
+            <input type="time" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Special Requests</label>
+          <textarea placeholder="e.g. Window seat, birthday setup, dietary needs..." rows="3"></textarea>
+        </div>
+        <button class="btn-confirm" id="confirmBook">Confirm Reservation</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== CONTACT INFO MODAL ===== -->
+  <div class="modal-overlay" id="contactOverlay">
+    <div class="modal glass" id="contactModal">
+      <button class="modal-close" id="closeContact">✕</button>
+      <div class="modal-header">
+        <span class="modal-icon">📍</span>
+        <h3>Find Us</h3>
+        <p>We're always here. Always brewing.</p>
+      </div>
+      <div class="modal-body">
+        <div class="contact-info-list">
+          <div class="contact-info-item">
+            <span class="ci-icon">📞</span>
+            <div>
+              <strong>Phone</strong>
+              <span>+234 810 000 1234</span>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <span class="ci-icon">✉️</span>
+            <div>
+              <strong>Email</strong>
+              <span>hello@aurumcoffee.ng</span>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <span class="ci-icon">📍</span>
+            <div>
+              <strong>Address</strong>
+              <span>14 Aurum Boulevard, Victoria Island<br>Lagos, Nigeria 101001</span>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <span class="ci-icon">🕐</span>
+            <div>
+              <strong>Hours</strong>
+              <span>Open 24 hours, 7 days a week</span>
+            </div>
+          </div>
+        </div>
+        <div class="contact-socials">
+          <p class="contact-socials-label">Follow Our Journey</p>
+          <div class="contact-social-row">
+            <a href="#" class="contact-social-btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              Instagram
+            </a>
+            <a href="#" class="contact-social-btn">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.18 8.18 0 004.78 1.54V6.77a4.85 4.85 0 01-1.01-.08z"/></svg>
+              TikTok
+            </a>
+            <a href="#" class="contact-social-btn">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+              Twitter / X
+            </a>
+            <a href="#" class="contact-social-btn">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+              Facebook
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== SUCCESS TOAST ===== -->
+  <div class="toast" id="toast">
+    <span class="toast-icon">✓</span>
+    <span class="toast-msg" id="toastMsg">Order confirmed!</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
